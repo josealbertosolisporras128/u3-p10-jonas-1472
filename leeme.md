@@ -15,3 +15,6 @@
 
 ## imagen con desenfoque mediana
 ![alt text](image-4.png)
+
+## resultados escritos
+![alt text](image-5.png)
